@@ -4,398 +4,452 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ATTENZIONE — DA TOGLIERE AL LANCIO VERO:
-     questa riga dice a Google di NON indicizzare la pagina.
-     Serve finché è solo un'anteprima di lavoro. -->
+<!-- ATTENZIONE — DA TOGLIERE AL LANCIO VERO: dice a Google di NON indicizzare la pagina. -->
 <meta name="robots" content="noindex, nofollow">
 
 <title>Consulenza tecnica all'acquisto di casa — Nuova 2B | Ariccia, Castelli Romani e Roma</title>
 <meta name="description" content="Prima di comprare casa, falla vedere a chi le case le rimette a posto. Sopralluogo tecnico, computo dei lavori e verifica di conformità ad Ariccia, nei Castelli Romani e a Roma.">
+<meta name="theme-color" content="#0E3653">
 
-<!-- Bootstrap 5.3 -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<!-- Icone -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-<!-- Colori e ritocchi: QUESTO è il file da toccare quando arrivano i colori aziendali -->
-<link href="css/personalizzazioni.css" rel="stylesheet">
+<link href="css/stile.css" rel="stylesheet">
 </head>
 
 <body>
 
-<!-- ============================================================
-     BARRA CONTATTI
-     ============================================================ -->
-<div class="barra-top py-2 d-none d-lg-block">
-  <div class="container d-flex justify-content-between align-items-center small">
-    <span><i class="bi bi-geo-alt me-1"></i>Ariccia (RM) — Castelli Romani, Roma e provincia</span>
-    <span>
-      <a href="tel:+393937588998" class="me-3"><i class="bi bi-telephone me-1"></i>393 758 8998</a>
-      <a href="mailto:nuova.2bcostruzioni@gmail.com"><i class="bi bi-envelope me-1"></i>nuova.2bcostruzioni@gmail.com</a>
-    </span>
-  </div>
-</div>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
 
 <!-- ============================================================
-     NAVIGAZIONE
+     TESTATA
      ============================================================ -->
-<nav class="navbar navbar-expand-lg sticky-top navbar-sito">
-  <div class="container">
-    <a class="navbar-brand" href="#">
-      <span class="logo-marchio">
-        <span class="marchio">Nuova 2B</span>
+<header class="testata" id="testata">
+  <div class="contenitore testata-riga">
+    <a class="logo" href="#inizio" aria-label="Nuova 2B — torna all'inizio">
+      <img src="img/logo-triangolo.png" alt="" width="600" height="284">
+      <span>
+        <strong>Nuova 2B</strong>
+        <small>Consulenza tecnica all'acquisto</small>
       </span>
-      <small class="d-block">Consulenza tecnica all'acquisto</small>
     </a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
-      <span class="navbar-toggler-icon"></span>
+
+    <button class="apri-menu" type="button" aria-expanded="false" aria-controls="menu">
+      <i class="bi bi-list" aria-hidden="true"></i><span class="vh">Apri il menu</span>
     </button>
-    <div class="collapse navbar-collapse" id="menu">
-      <ul class="navbar-nav ms-auto align-items-lg-center">
-        <li class="nav-item"><a class="nav-link" href="#perche">Perché</a></li>
-        <li class="nav-item"><a class="nav-link" href="#situazioni">Da chi compri</a></li>
-        <li class="nav-item"><a class="nav-link" href="#servizi">Servizi</a></li>
-        <li class="nav-item"><a class="nav-link" href="#come-funziona">Come funziona</a></li>
-        <li class="nav-item"><a class="nav-link" href="#contatti">Contatti</a></li>
-        <li class="nav-item ms-lg-3"><a class="btn btn-brand" href="#contatti">Prenota una chiamata</a></li>
-      </ul>
-    </div>
-  </div>
-</nav>
 
-<!-- ============================================================
-     APERTURA — titolo + modulo
-     ============================================================ -->
-<header id="apertura" class="sezione-apertura py-5">
-  <div class="container">
-
-    <!-- IMMAGINE PRINCIPALE — prima riga del container -->
-    <figure class="immagine-principale mb-5">
-      <img src="img/ristrutturazione.jpg"
-           alt="La stessa coppia in due stanze: a sinistra una casa ristrutturata e luminosa, a destra la stessa stanza con crepe, muffa e calcinacci"
-           class="img-fluid w-100">
-      <figcaption>
-        <div class="row text-center">
-          <div class="col-6"><span class="didascalia">La casa che hai in mente</span></div>
-          <div class="col-6"><span class="didascalia didascalia-scura">Quella che rischi di comprare</span></div>
-        </div>
-      </figcaption>
-    </figure>
-
-    <div class="row g-5 align-items-center">
-
-      <div class="col-lg-7">
-        <p class="domanda-apertura">Stai comprando casa? Sei sicuro che non ci siano sorprese?</p>
-        <h1 class="titolo-apertura">Falla vedere a chi le case le rimette a posto</h1>
-        <p class="lead">
-          Un'impresa di ristrutturazioni dalla tua parte al sopralluogo: ti dice cosa c'è che non va
-          e quanto costa davvero rimetterla a posto — prima che tu firmi.
-        </p>
-        <p class="zona"><i class="bi bi-geo-alt me-1"></i>Ariccia, Castelli Romani, Roma e provincia.</p>
-        <a href="#come-funziona" class="btn btn-brand btn-lg">Vedi come funziona</a>
-        <a href="tel:+393937588998" class="btn btn-link btn-lg">oppure chiama il 393 758 8998</a>
-      </div>
-
-      <div class="col-lg-5">
-        <!-- Niente modulo: si scrive direttamente su WhatsApp. -->
-        <div class="card riquadro-whatsapp">
-          <div class="card-body text-center">
-            <i class="bi bi-whatsapp icona-whatsapp" aria-hidden="true"></i>
-            <h2 class="h4 mb-2">Parliamone su WhatsApp</h2>
-            <p class="mb-4">Scrivimi due righe sulla casa che stai valutando.
-              Ti rispondo io, e la prima chiacchierata è senza impegno.</p>
-
-            <a class="btn btn-whatsapp btn-lg w-100"
-               href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
-               target="_blank" rel="noopener">
-              <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Apri la chat
-            </a>
-
-            <p class="oppure mb-2">oppure</p>
-
-            <a class="btn btn-outline-brand w-100" href="tel:+393937588998">
-              <i class="bi bi-telephone me-2" aria-hidden="true"></i>Chiama il 393 758 8998
-            </a>
-
-            <p class="nota-riquadro mb-0">
-              Rispondo io, di solito in giornata.
-            </p>
-          </div>
-        </div>
-      </div>
-
-    </div>
+    <nav id="menu" class="menu" aria-label="Menu principale">
+      <a href="#perche">Perché</a>
+      <a href="#servizi">Servizi</a>
+      <a href="#come-funziona">Come funziona</a>
+      <a href="#recensioni">Recensioni</a>
+      <a class="bottone bottone-blu bottone-piccolo" href="#contatti">Scrivimi</a>
+    </nav>
   </div>
 </header>
 
+<main id="contenuto">
+
 <!-- ============================================================
-     PERCHÉ SERVE UN CONSULENTE
+     APERTURA
      ============================================================ -->
-<section id="perche" class="py-5">
-  <div class="container">
-    <div class="row g-5">
+<section class="apertura" id="inizio">
+  <div class="contenitore apertura-griglia">
 
-      <div class="col-lg-7">
-        <h2 class="titolo-sezione">Chi vende ha già il suo esperto</h2>
-        <p>
-          La consulenza tecnica all'acquisto ti fa scoprire in anticipo tutto ciò che incide sul valore
-          reale di un immobile, e ti dà un vantaggio concreto nella trattativa.
-        </p>
-        <p>
-          Soprattutto, ti evita le sorprese di spesa: quei costi nascosti che saltano fuori solo dopo il
-          rogito. Io ti dico prima, e senza giri di parole, di cosa ha davvero bisogno la casa che stai
-          per comprare.
-        </p>
-        <p>
-          Ristrutturo case da più di 20 anni: impianti, umidità, muri, infissi. I lavori che servono alla
-          tua nuova casa li ho già fatti decine di volte, quindi non li stimo a occhio — so quanto costano.
-        </p>
-        <a href="#contatti" class="btn btn-brand">Prenota una chiamata</a>
+    <div class="apertura-testo">
+      <h1>Stai comprando casa? Sei sicuro che non ci siano sorprese?</h1>
+      <p class="risposta">Falla vedere a chi le case le rimette a posto.</p>
+      <p class="introduzione">
+        Un'impresa di ristrutturazioni dalla tua parte al sopralluogo: ti dice cosa c'è che non va
+        e quanto costa davvero rimetterla a posto — prima che tu firmi.
+      </p>
+
+      <div class="azioni">
+        <a class="bottone bottone-whatsapp"
+           href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
+           target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>Scrivimi su WhatsApp
+        </a>
+        <a class="bottone bottone-contorno" href="tel:+393937588998">
+          <i class="bi bi-telephone" aria-hidden="true"></i>393 758 8998
+        </a>
       </div>
+      <p class="nota-risposta"><i class="bi bi-clock" aria-hidden="true"></i>Rispondo io, di solito in giornata. La prima chiacchierata è senza impegno.</p>
 
-      <div class="col-lg-5">
-        <!-- Schemino "chi lavora per chi" -->
-        <ul class="elenco-parti list-unstyled">
-          <li>
-            <span class="chi">L'agenzia</span>
-            <span class="per-chi">lavora per chi vende</span>
-          </li>
-          <li>
-            <span class="chi">Il notaio</span>
-            <span class="per-chi">certifica l'atto</span>
-          </li>
-          <li class="in-evidenza">
-            <span class="chi">Il tuo consulente</span>
-            <span class="per-chi">lavora per te</span>
-          </li>
-        </ul>
+      <ul class="fatti" aria-label="In breve">
+        <li><strong>20+ anni</strong><span>di ristrutturazioni</span></li>
+        <li><strong>da 150 €</strong><span>+ IVA, prima visita e computo</span></li>
+        <li><strong>Castelli Romani</strong><span>Ariccia, Roma e provincia</span></li>
+      </ul>
+    </div>
+
+    <figure class="apertura-foto">
+      <img src="img/ristrutturazione.jpg"
+           alt="La stessa coppia in due stanze: a sinistra una casa ristrutturata e luminosa, a destra la stessa stanza con crepe, muffa e calcinacci"
+           width="1376" height="768" fetchpriority="high">
+      <figcaption>
+        <span>La casa che hai in mente</span>
+        <span class="scura">Quella che rischi di comprare</span>
+      </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     PERCHÉ
+     ============================================================ -->
+<section class="sezione" id="perche">
+  <div class="contenitore due-colonne">
+    <div>
+      <h2>Chi vende ha già il suo esperto</h2>
+      <p>
+        La consulenza tecnica all'acquisto ti fa scoprire in anticipo tutto ciò che incide sul valore
+        reale di un immobile, e ti dà un vantaggio concreto nella trattativa.
+      </p>
+      <p>
+        Soprattutto, ti evita le sorprese di spesa: quei costi nascosti che saltano fuori solo dopo il
+        rogito. Io ti dico prima, e senza giri di parole, di cosa ha davvero bisogno la casa che stai
+        per comprare.
+      </p>
+    </div>
+
+    <div class="parti" role="list" aria-label="Chi lavora per chi nella compravendita">
+      <div class="parte" role="listitem">
+        <i class="bi bi-shop" aria-hidden="true"></i>
+        <span class="chi">L'agenzia</span>
+        <span class="per-chi">lavora per chi vende</span>
       </div>
-
+      <div class="parte" role="listitem">
+        <i class="bi bi-vector-pen" aria-hidden="true"></i>
+        <span class="chi">Il notaio</span>
+        <span class="per-chi">certifica l'atto</span>
+      </div>
+      <div class="parte parte-tua" role="listitem">
+        <i class="bi bi-person-check" aria-hidden="true"></i>
+        <span class="chi">Il tuo consulente</span>
+        <span class="per-chi">lavora per te</span>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     DA CHI STAI COMPRANDO
+     DA CHI COMPRI
      ============================================================ -->
-<section id="situazioni" class="py-5 sezione-alternata">
-  <div class="container">
-    <p class="occhiello">Due punti di partenza</p>
-    <h2 class="titolo-sezione mb-4">Da chi stai comprando?</h2>
-    <div class="row g-4">
+<section class="sezione sezione-grigia" id="situazioni">
+  <div class="contenitore">
+    <div class="intestazione">
+      <h2>Da chi stai comprando?</h2>
+      <p>Due punti di partenza, lo stesso bisogno: qualcuno che stia solo dalla tua parte.</p>
+    </div>
 
-      <div class="col-md-6">
-        <div class="card h-100 scheda">
-          <div class="card-body">
-            <h3 class="h4">Compri da un privato</h3>
-            <p class="mb-0">
-              Risparmi le commissioni d'agenzia, ma porti avanti la trattativa da solo. Senza le giuste
-              competenze tecniche il rischio di valutare male la casa — e di pagarla troppo — è alto.
-              Al sopralluogo ci vengo io, e ci penso io a darti i numeri reali.
-            </p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-6">
-        <div class="card h-100 scheda">
-          <div class="card-body">
-            <h3 class="h4">Compri tramite agenzia</h3>
-            <p class="mb-0">
-              Il timore più comune è che l'agenzia faccia soprattutto l'interesse di chi vende e che,
-              incassata la commissione, non abbia più motivo di seguirti. Un consulente che sta solo dalla
-              tua parte tutela le tue esigenze e il tuo investimento.
-            </p>
-          </div>
-        </div>
-      </div>
-
+    <div class="confronto">
+      <article>
+        <h3>Compri da un privato</h3>
+        <p>
+          Risparmi le commissioni d'agenzia, ma porti avanti la trattativa da solo. Senza le giuste
+          competenze tecniche il rischio di valutare male la casa — e di pagarla troppo — è alto.
+          Al sopralluogo ci vengo io, e ci penso io a darti i numeri reali.
+        </p>
+      </article>
+      <article>
+        <h3>Compri tramite agenzia</h3>
+        <p>
+          Il timore più comune è che l'agenzia faccia soprattutto l'interesse di chi vende e che,
+          incassata la commissione, non abbia più motivo di seguirti. Un consulente che sta solo dalla
+          tua parte tutela le tue esigenze e il tuo investimento.
+        </p>
+      </article>
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     I SERVIZI
+     SERVIZI
      ============================================================ -->
-<section id="servizi" class="py-5">
-  <div class="container">
-    <p class="occhiello">Cosa faccio per te</p>
-    <h2 class="titolo-sezione mb-4">I servizi</h2>
-    <div class="row g-4">
-
-      <div class="col-md-4">
-        <div class="card h-100 scheda">
-          <div class="card-body">
-            <i class="bi bi-calculator icona-servizio"></i>
-            <h3 class="h5">Preventivo dei lavori</h3>
-            <p class="mb-0">I numeri chiari per adeguare la casa alle tue esigenze, prima dell'acquisto.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card h-100 scheda">
-          <div class="card-body">
-            <i class="bi bi-rulers icona-servizio"></i>
-            <h3 class="h5">Architetto e arredatore</h3>
-            <p class="mb-0">Un gruppo di lavoro integrato, fino alla scelta del mobilio.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card h-100 scheda">
-          <div class="card-body">
-            <i class="bi bi-box-seam icona-servizio"></i>
-            <h3 class="h5">Acquisto dei materiali</h3>
-            <p class="mb-0">Assistenza per comprare i materiali della ristrutturazione alle giuste condizioni.</p>
-          </div>
-        </div>
-      </div>
-
+<section class="sezione" id="servizi">
+  <div class="contenitore">
+    <div class="intestazione">
+      <h2>I servizi</h2>
+      <p>Si parte dalla visita in casa. Il resto, se ti serve, lo facciamo insieme.</p>
     </div>
 
-    <p class="riga-prezzo mt-4 mb-0">
-      Prima visita in casa e computo dei lavori: <strong>a partire da 150 € + IVA</strong>.
-      Te lo dico prima di venire, senza sorprese.
-    </p>
+    <div class="servizi">
+      <div class="servizio-principale">
+        <h3>Prima visita in casa e computo dei lavori</h3>
+        <p class="prezzo"><span>da</span> 150&nbsp;€ <small>+ IVA</small></p>
+        <p>Te lo dico prima di venire, senza sorprese.</p>
+        <a class="bottone bottone-chiaro"
+           href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
+           target="_blank" rel="noopener">
+          <i class="bi bi-whatsapp" aria-hidden="true"></i>Chiedi una visita
+        </a>
+      </div>
+
+      <ul class="servizi-elenco">
+        <li>
+          <i class="bi bi-calculator" aria-hidden="true"></i>
+          <div>
+            <h3>Preventivo dei lavori</h3>
+            <p>I numeri chiari per adeguare la casa alle tue esigenze, prima dell'acquisto.</p>
+          </div>
+        </li>
+        <li>
+          <i class="bi bi-rulers" aria-hidden="true"></i>
+          <div>
+            <h3>Architetto e arredatore</h3>
+            <p>Un gruppo di lavoro integrato, fino alla scelta del mobilio.</p>
+          </div>
+        </li>
+        <li>
+          <i class="bi bi-box-seam" aria-hidden="true"></i>
+          <div>
+            <h3>Acquisto dei materiali</h3>
+            <p>Assistenza per comprare i materiali della ristrutturazione alle giuste condizioni.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
   </div>
 </section>
 
 <!-- ============================================================
      COME FUNZIONA
      ============================================================ -->
-<section id="come-funziona" class="py-5 sezione-scura">
-  <div class="container">
-    <p class="occhiello">Dal primo sopralluogo alla firma</p>
-    <h2 class="titolo-sezione mb-4">Come funziona</h2>
-    <div class="row g-4">
+<section class="sezione sezione-blu" id="come-funziona">
+  <div class="contenitore">
+    <div class="intestazione">
+      <h2>Come funziona</h2>
+      <p>Dal primo sopralluogo alla firma, in quattro passi.</p>
+    </div>
 
-      <div class="col-lg-3 col-md-6">
-        <div class="passo h-100">
-          <span class="numero">1</span>
-          <h3 class="h5">Sopralluogo insieme</h3>
-          <p class="mb-0">Ti accompagno a vedere la casa con l'occhio di chi le ristruttura tutti i giorni,
-            e ti do una valutazione precisa del suo stato reale.</p>
-        </div>
-      </div>
+    <ol class="passi">
+      <li>
+        <span class="numero" aria-hidden="true">1</span>
+        <h3>Sopralluogo insieme</h3>
+        <p>Ti accompagno a vedere la casa con l'occhio di chi le ristruttura tutti i giorni,
+          e ti do una valutazione precisa del suo stato reale.</p>
+      </li>
+      <li>
+        <span class="numero" aria-hidden="true">2</span>
+        <h3>Supporto alla trattativa</h3>
+        <p>Ti do tutte le informazioni per presentare una proposta equilibrata e ben argomentata.</p>
+      </li>
+      <li>
+        <span class="numero" aria-hidden="true">3</span>
+        <h3>Accesso agli atti</h3>
+        <p>Un geometra abilitato recupera in Comune e al Catasto la documentazione
+          depositata sull'immobile: planimetrie, pratiche edilizie, visure.</p>
+      </li>
+      <li>
+        <span class="numero" aria-hidden="true">4</span>
+        <h3>Verifica di conformità</h3>
+        <p>Confrontiamo quello che risulta depositato con lo stato reale della casa. Così sai
+          prima di firmare se l'immobile è conforme — e, se non lo è, cosa serve per sistemarlo.</p>
+      </li>
+    </ol>
+  </div>
+</section>
 
-      <div class="col-lg-3 col-md-6">
-        <div class="passo h-100">
-          <span class="numero">2</span>
-          <h3 class="h5">Supporto alla trattativa</h3>
-          <p class="mb-0">Ti do tutte le informazioni per presentare una proposta equilibrata
-            e ben argomentata.</p>
-        </div>
-      </div>
+<!-- ============================================================
+     CHI VIENE A VEDERE LA CASA — titolare e squadra
+     Le foto sono segnaposti dichiarati: sostituire con le foto vere.
+     ============================================================ -->
+<section class="sezione" id="chi-sono">
+  <div class="contenitore squadra">
 
-      <div class="col-lg-3 col-md-6">
-        <div class="passo h-100">
-          <span class="numero">3</span>
-          <h3 class="h5">Accesso agli atti</h3>
-          <p class="mb-0">Un geometra abilitato recupera in Comune e al Catasto la documentazione
-            depositata sull'immobile: planimetrie, pratiche edilizie, visure.</p>
-        </div>
+    <!-- FOTO DEL TITOLARE: salvarla come img/titolare.jpg (verticale 4:5, es. 1200x1500).
+         Appena il file esiste compare da sola; finché manca resta il segnaposto. -->
+    <figure class="foto-titolare">
+      <div class="segnaposto" aria-hidden="true">
+        <img src="img/logo-triangolo.png" alt="" width="600" height="284">
+        <span>Foto di Marco Bailetti in arrivo</span>
       </div>
+      <img class="foto-vera" src="img/titolare.jpg" alt="Marco Bailetti, titolare di Nuova 2B"
+           width="1122" height="1402" loading="lazy" onerror="this.remove()">
+    </figure>
 
-      <div class="col-lg-3 col-md-6">
-        <div class="passo h-100">
-          <span class="numero">4</span>
-          <h3 class="h5">Verifica di conformità</h3>
-          <p class="mb-0">Confrontiamo quello che risulta depositato con lo stato reale della casa. Così sai
-            prima di firmare se l'immobile è conforme — e, se non lo è, cosa serve per sistemarlo.</p>
-        </div>
-      </div>
+    <div class="squadra-testo">
+      <h2>Al sopralluogo ci vengo io</h2>
+      <p class="firma-titolare"><strong>Marco Bailetti</strong>, titolare di Nuova 2B</p>
+      <p class="squadra-lead">
+        Ristrutturo case da più di 20 anni: impianti, umidità, muri, infissi. I lavori che servono alla
+        tua nuova casa li ho già fatti decine di volte, quindi non li stimo a occhio — so quanto costano.
+      </p>
+      <p>Dietro di me c'è una squadra completa, che entra in gioco quando serve:</p>
+
+      <ul class="ruoli">
+        <li><div><strong>La squadra di cantiere</strong><span>impianti, umidità, muri, infissi</span></div></li>
+        <li><div><strong>Il geometra abilitato</strong><span>atti in Comune e al Catasto, conformità</span></div></li>
+        <li><div><strong>L'architetto</strong><span>il progetto della tua nuova casa</span></div></li>
+        <li><div><strong>L'arredatore</strong><span>fino alla scelta del mobilio</span></div></li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============================================================
+     DICONO DI ME — recensioni vere, con le parole di chi le ha scritte
+     ============================================================ -->
+<section class="sezione sezione-grigia" id="recensioni">
+  <div class="contenitore">
+    <div class="intestazione">
+      <h2>Dicono di me</h2>
+      <p>Clienti e collaboratori, con parole loro.</p>
+    </div>
+
+    <div class="recensioni">
+
+      <figure class="recensione recensione-principale">
+        <blockquote>
+          <p class="recensione-incipit">«Sono stati al nostro fianco fin dalla prima visita della casa, non solo durante i lavori.»</p>
+          <p>Ci conosciamo da quindici anni e ci siamo affidati a loro per più case. Sono stati al nostro fianco fin dalla prima visita dell’immobile e dalla valutazione dei costi, non solo durante i lavori, suggerendoci soluzioni tecniche e stilistiche per migliorare il risultato e contenere la spesa: nella prima casa ci fecero notare e demolire un controsoffitto che non sapevamo nemmeno di avere, e l’estetica della stanza ne guadagnò molto. Preventivo e tempi sempre rispettati. Li abbiamo consigliati a diversi amici, tutti soddisfatti: te li consiglio a occhi chiusi.</p>
+        </blockquote>
+        <figcaption><strong>Daniele e Michela</strong><span>Clienti</span></figcaption>
+      </figure>
+
+      <figure class="recensione">
+        <blockquote>
+          <p class="recensione-incipit">«Nessuna sorpresa, e con le imprese già questa è una sorpresa 🤣»</p>
+          <p>Li abbiamo scelti dopo averne sentito parlare bene, per una ristrutturazione parziale, e non ci siamo pentiti. Hanno analizzato tutto con cura e preparato un capitolato ben fatto, dandoci anche dritte importanti. Cari ma onesti, e alla fine nessuna sorpresa: preventivo e tempi rispettati. Veloci, precisi e flessibili. Li abbiamo già consigliati ad altri — per noi Marco è un impresario serio, che ti ascolta e se serve ti calma pure 😜</p>
+        </blockquote>
+        <figcaption><strong>Piero e Lucia</strong><span>Clienti</span></figcaption>
+      </figure>
+
+      <figure class="recensione">
+        <blockquote>
+          <p class="recensione-incipit">«A cinque anni dai lavori è ancora tutto perfetto: non abbiamo mai avuto bisogno di un ritocco.»</p>
+          <p>Ci affidammo a Marco e al suo team per un’importante ristrutturazione, dopo che ci aveva presentati David Nardini di Redart. Fin dal primo incontro ci ispirò fiducia: propose idee interessanti, messe poi in pratica da un team di esperti. Lavori durati quattro mesi, eseguiti a regola d’arte, con precisione e competenza. Capacità, professionalità, correttezza e onestà — e a cinque anni di distanza è ancora tutto perfetto, senza il minimo ritocco.</p>
+        </blockquote>
+        <figcaption><strong>Gino</strong><span>Cliente</span></figcaption>
+      </figure>
+
+      <figure class="recensione recensione-collaboratore">
+        <blockquote>
+          <p class="recensione-incipit">«Quando c’è un imprevisto, lo segnala subito e ti porta già la soluzione.»</p>
+          <p>Collaboro con la Nuova 2B da circa cinque anni. Le qualità che apprezzo di più sono competenza, disponibilità, trasparenza e correttezza; rispetto ad altre ditte conosciute in passato, ciò che la distingue è l’affidabilità. Hanno una vasta conoscenza di prodotti e tecniche moderne, fondamentale per avere sempre una soluzione sostenibile, e quando spunta un imprevisto lo segnalano proponendo subito come risolverlo.</p>
+        </blockquote>
+        <figcaption><strong>Andrea Ceraolo</strong><span>Collaboratore · finanza e assicurazioni</span></figcaption>
+      </figure>
 
     </div>
   </div>
 </section>
 
 <!-- ============================================================
-     DICONO DI ME — disattivata finché non arrivano le testimonianze.
-     Per accendere la sezione: togliere questo commento.
-     ============================================================
-<section id="testimonianze" class="py-5 sezione-alternata">
-  <div class="container">
-    <p class="occhiello">Chi mi ha già scelto</p>
-    <h2 class="titolo-sezione mb-4">Dicono di me</h2>
-    <div class="row g-4">
-      <div class="col-md-4">
-        <blockquote class="card h-100 scheda p-4 mb-0">
-          <p>[Testimonianza — due righe, con parole sue]</p>
-          <footer class="blockquote-footer mb-0">[Nome cliente], <cite>[Zona]</cite></footer>
-        </blockquote>
-      </div>
+     DOMANDE FREQUENTI — solo fatti già presenti nella pagina
+     ============================================================ -->
+<section class="sezione" id="domande">
+  <div class="contenitore due-colonne domande">
+    <div>
+      <h2>Domande che mi fanno spesso</h2>
+      <p>Se la tua non c'è, scrivimela su WhatsApp.</p>
+    </div>
+    <div class="elenco-domande">
+      <details open>
+        <summary>Quanto costa?</summary>
+        <p>La prima visita in casa con il computo dei lavori parte da 150 € + IVA. Te lo dico prima di venire, senza sorprese.</p>
+      </details>
+      <details>
+        <summary>La prima chiamata mi impegna?</summary>
+        <p>No. La prima chiamata è conoscitiva e senza impegno: mi racconti la casa che stai valutando.</p>
+      </details>
+      <details>
+        <summary>Chi viene a vedere la casa?</summary>
+        <p>Ci vengo io, Marco Bailetti, con l'occhio di chi ristruttura case tutti i giorni. Per gli atti in Comune e al Catasto lavora con me un geometra abilitato.</p>
+      </details>
+      <details>
+        <summary>Serve anche se compro tramite agenzia?</summary>
+        <p>Sì: l'agenzia lavora per chi vende. Un consulente che sta solo dalla tua parte tutela le tue esigenze e il tuo investimento.</p>
+      </details>
+      <details>
+        <summary>In che zona lavori?</summary>
+        <p>Ariccia, Castelli Romani, Roma e provincia.</p>
+      </details>
     </div>
   </div>
 </section>
-     ============================================================ -->
 
 <!-- ============================================================
      CHIUSURA
      ============================================================ -->
-<section id="contatti" class="py-5 sezione-chiusura">
-  <div class="container">
-    <div class="row align-items-center g-4">
-      <div class="col-lg-8">
-        <h2 class="titolo-sezione">Stai per comprare casa?</h2>
-        <p class="lead mb-0">Raccontami la casa che stai valutando.
-          La prima chiamata è conoscitiva e senza impegno.</p>
-      </div>
-      <div class="col-lg-4 text-lg-end">
-        <a href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
-           target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg mb-2">
-          <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Scrivimi su WhatsApp
-        </a>
-        <a href="tel:+393937588998" class="btn btn-outline-brand btn-lg">
-          <i class="bi bi-telephone me-2" aria-hidden="true"></i>393 758 8998
-        </a>
-      </div>
+<section class="chiusura" id="contatti">
+  <div class="contenitore chiusura-riquadro">
+    <div>
+      <h2>Stai per comprare casa?</h2>
+      <p>Raccontami la casa che stai valutando. La prima chiamata è conoscitiva e senza impegno.</p>
+    </div>
+    <div class="azioni">
+      <a class="bottone bottone-whatsapp"
+         href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
+         target="_blank" rel="noopener">
+        <i class="bi bi-whatsapp" aria-hidden="true"></i>Scrivimi su WhatsApp
+      </a>
+      <a class="bottone bottone-chiaro" href="tel:+393937588998">
+        <i class="bi bi-telephone" aria-hidden="true"></i>Chiama il 393 758 8998
+      </a>
     </div>
   </div>
 </section>
 
+</main>
+
 <!-- ============================================================
      PIÈ DI PAGINA
      ============================================================ -->
-<footer class="py-5 pie-pagina">
-  <div class="container">
-    <div class="row g-4">
-
-      <div class="col-md-4">
-        <p class="marchio mb-2">Nuova 2B</p>
-        <p class="mb-1">Ariccia (RM) — Castelli Romani, Roma e provincia</p>
-        <p class="mb-1"><a href="tel:+393937588998">393 758 8998</a></p>
-        <p class="mb-0"><a href="mailto:nuova.2bcostruzioni@gmail.com">nuova.2bcostruzioni@gmail.com</a></p>
-      </div>
-
-      <div class="col-md-4">
-        <p class="titolo-colonna">La pagina</p>
-        <ul class="list-unstyled mb-0">
-          <li><a href="#perche">Perché serve un consulente</a></li>
-          <li><a href="#situazioni">Da chi stai comprando</a></li>
-          <li><a href="#servizi">I servizi</a></li>
-          <li><a href="#come-funziona">Come funziona</a></li>
-          <li><a href="#contatti">Contatti</a></li>
-        </ul>
-      </div>
-
-      <div class="col-md-4">
-        <p class="titolo-colonna">Scrivimi</p>
-        <p>Due righe su WhatsApp e ne parliamo.</p>
-        <a class="btn btn-whatsapp"
-           href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
-           target="_blank" rel="noopener">
-          <i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Apri la chat
-        </a>
-      </div>
-
+<footer class="piede">
+  <div class="contenitore piede-griglia">
+    <div>
+      <p class="piede-marchio">Nuova 2B</p>
+      <p>Consulenza tecnica all'acquisto<br>Titolare: Marco Bailetti<br>Ariccia (RM) — Castelli Romani, Roma e provincia</p>
     </div>
-
-    <hr class="my-4">
-    <p class="small mb-0">Nuova 2B — P. IVA 15567151004</p>
+    <div>
+      <p class="piede-titolo">Contatti</p>
+      <p><a href="tel:+393937588998">393 758 8998</a><br>
+         <a href="mailto:nuova.2bcostruzioni@gmail.com">nuova.2bcostruzioni@gmail.com</a></p>
+    </div>
+    <div>
+      <p class="piede-titolo">La pagina</p>
+      <p class="piede-link">
+        <a href="#perche">Perché</a><a href="#servizi">Servizi</a><a href="#come-funziona">Come funziona</a>
+        <a href="#chi-sono">Chi viene</a><a href="#recensioni">Recensioni</a><a href="#domande">Domande</a>
+      </p>
+    </div>
   </div>
+  <div class="contenitore piede-legale">Nuova 2B — P. IVA 15567151004</div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Barra contatti fissa sui telefoni -->
+<div class="barra-mobile" aria-label="Contatti rapidi">
+  <a class="bottone bottone-whatsapp"
+     href="https://wa.me/393937588998?text=Contatto%20da%20sito.%20Buongiorno%2C%20vorrei%20essere%20ricontattato."
+     target="_blank" rel="noopener"><i class="bi bi-whatsapp" aria-hidden="true"></i>WhatsApp</a>
+  <a class="bottone bottone-blu" href="tel:+393937588998"><i class="bi bi-telephone" aria-hidden="true"></i>Chiama</a>
+</div>
+
+<script>
+  // Menu su telefono
+  (function () {
+    var bottone = document.querySelector('.apri-menu');
+    var menu = document.getElementById('menu');
+    var icona = bottone.querySelector('i');
+    function imposta(aperto) {
+      bottone.setAttribute('aria-expanded', aperto);
+      menu.classList.toggle('aperto', aperto);
+      icona.className = aperto ? 'bi bi-x-lg' : 'bi bi-list';
+    }
+    bottone.addEventListener('click', function () { imposta(bottone.getAttribute('aria-expanded') !== 'true'); });
+    menu.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { imposta(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') imposta(false); });
+
+    // Testata con ombra dopo il primo scorrimento
+    var testata = document.getElementById('testata');
+    function ombra() { testata.classList.toggle('scorsa', window.scrollY > 8); }
+    window.addEventListener('scroll', ombra, { passive: true }); ombra();
+  })();
+</script>
 </body>
 </html>
